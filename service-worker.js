@@ -1,4 +1,4 @@
-const CACHE_NAME = 'qianggu-order-app-v1-12-icon-force-update';
+const CACHE_NAME = 'qianggu-order-app-v1-14-dark-launcher-icon';
 const ASSETS = [
   './',
   './index.html',
@@ -6,7 +6,8 @@ const ASSETS = [
   './favicon.png',
   './icons/icon-192-v112.png',
   './icons/icon-512-v112.png',
-  './icons/maskable-512-v112.png',
+  './icons/maskable-192-dark-v114.png',
+  './icons/maskable-512-dark-v114.png',
   './icons/apple-touch-icon-v112.png',
   './圖示/icon-192.png',
   './圖示/icon-512.png',
